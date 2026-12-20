@@ -1,0 +1,26 @@
+# Environment files & secrets
+.env*
+
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+# Logs & coverage
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
